@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC202 LAYOUT 04: Sidebar Stack</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container{
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+        }
+        .sidebar{
+            border: 2px solid yellow;
+            background-color: papayawhip;
+            padding: 0;
+            margin: 0;
+            font-size: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>DCC202 LAYOUT 04: SIDEBAR STACK</h1>
+    <article class = container>
+        <menu class = sidebar>
+            <li>Primeiro</li>
+            <li>Segundo</li>
+            <li>Terceiro</li>
+        </menu>
+        <section> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis dignissimos ducimus minima voluptatibus officia autem vel numquam voluptatem cum consectetur ex, delectus repudiandae quam, beatae quidem perspiciatis, id qui deserunt.</section>
+        <footer>
+            &copy;DCC202
+        </footer>
+    </article>
+    
+</body>
+</html>

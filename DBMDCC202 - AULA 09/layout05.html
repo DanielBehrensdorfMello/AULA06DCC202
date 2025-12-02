@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC202 LAYOUT 05: Holy Gray</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container{
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            grid-template-columns: auto 1fr auto;
+        }
+        .sidebar{
+            border: 2px solid yellow;
+            background-color: papayawhip;
+            padding: 0;
+            margin: 10px;
+            font-size: 20px;
+            font-style: italic;
+            grid-column: 1/2;
+            grid-row: 2/3;
+        }
+        section{
+            background-color: lightgray;
+            padding: 1em;
+            margin: 10px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            grid-column: 2/3;
+            grid-row: 2/3;
+        }
+        menu{
+            grid-column: 1/2;
+            grid-row: 2/3
+        }
+        footer{
+            grid-column: 1/4;
+            grid-row: 3/4;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>DCC202 LAYOUT 05: HOLY GRAY</h1>
+    <article class = container>
+        <header>
+            <h2>Welcome to the Holy Gray Layout</h2>
+        </header>
+        <menu class = sidebar>
+            <li>Primeiro</li>
+            <li>Segundo</li>
+            <li>Terceiro</li>
+        </menu>
+        <section> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis dignissimos ducimus minima voluptatibus officia autem vel numquam voluptatem cum consectetur ex, delectus repudiandae quam, beatae quidem perspiciatis, id qui deserunt.</section>
+        <aside>
+            BET202
+            APOSTE AGORA!
+        </aside>
+        <footer>
+            &copy;DCC202
+        </footer>
+    </article>
+    
+</body>
+</html>
